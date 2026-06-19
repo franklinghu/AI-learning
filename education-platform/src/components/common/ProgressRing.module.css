@@ -1,0 +1,26 @@
+.ring {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svg {
+  transform: rotate(-90deg);
+}
+
+.bg {
+  fill: none;
+}
+
+.progress {
+  fill: none;
+  transition: stroke-dashoffset 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.value {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--text-primary);
+}

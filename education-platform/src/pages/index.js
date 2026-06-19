@@ -1,0 +1,8 @@
+export { default as Home } from './Home'
+export { default as Login } from './Login'
+export { default as Register } from './Register'
+export { default as Subjects } from './Subjects'
+export { default as SubjectDetail } from './SubjectDetail'
+export { default as Progress } from './Progress'
+export { default as Community } from './Community'
+export { default as Achievements } from './Achievements'

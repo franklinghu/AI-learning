@@ -1,0 +1,85 @@
+.badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  transition: all var(--transition-base);
+  text-align: center;
+}
+
+.badge:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  transition: all var(--transition-base);
+}
+
+.name {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.date {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+/* Unlocked State */
+.unlocked .iconWrapper {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: var(--text-inverse);
+  box-shadow: 0 4px 12px rgba(212, 165, 116, 0.3);
+}
+
+.unlocked:hover .iconWrapper {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(212, 165, 116, 0.4);
+}
+
+/* Locked State */
+.locked .iconWrapper {
+  width: 48px;
+  height: 48px;
+  background: var(--bg-hover);
+  color: var(--text-muted);
+}
+
+.locked {
+  opacity: 0.7;
+}
+
+.locked .name {
+  color: var(--text-secondary);
+}
+
+/* Sizes */
+.sm .iconWrapper {
+  width: 36px;
+  height: 36px;
+}
+
+.sm .name {
+  font-size: var(--text-xs);
+}
+
+.lg .iconWrapper {
+  width: 64px;
+  height: 64px;
+}
+
+.lg .name {
+  font-size: var(--text-base);
+}
